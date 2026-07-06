@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset (tải lại bằng scripts/download_dataset.py)
+data/
+
+# Kết quả train/inference của ultralytics
+runs/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Khác
+*.log
+.DS_Store
+Thumbs.db
